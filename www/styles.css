@@ -38,3 +38,9 @@
 .history-exercise{padding:10px 0;border-top:1px solid var(--line)}.history-set-edit{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;align-items:end;margin:8px 0}.history-set-edit span{font-size:12px;color:var(--muted)}.history-set-edit label{margin:0;font-size:11px}.history-set-edit input{padding:8px;font-size:14px;min-width:0}@media(max-width:420px){.history-set-edit{grid-template-columns:1fr 1fr}.history-set-edit span{grid-column:1/-1}}
 
 .progress-track{height:9px;background:var(--line);border-radius:99px;overflow:hidden;margin:12px 0 18px}.progress-fill{height:100%;width:0;background:#8ebd2c;border-radius:99px;transition:width .2s ease}
+
+/* v12: controles de quantidade de séries e exercícios recolhíveis */
+.set-count-control{display:flex;align-items:center;gap:6px}.set-count-control input{min-width:0;flex:1}.session-exercise{padding:0!important;overflow:hidden}.session-exercise>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;cursor:pointer;list-style:none;padding:15px}.session-exercise>summary::-webkit-details-marker{display:none}.session-exercise>summary:after{content:'⌄';font-size:1.1rem;color:var(--muted,#777)}.session-exercise:not([open])>summary:after{content:'›'}.session-exercise-body{padding:0 14px 14px}.session-exercise-body>.spread{margin-top:2px}
+
+/* v13: seletor de exercícios da sessão e estado recolhido */
+#sessionExercisePicker[hidden]{display:none!important}#sessionExercisePicker{margin:12px 0;padding:14px}#sessionExerciseOptions{display:grid;grid-template-columns:1fr;gap:8px;margin-top:10px}#sessionExerciseOptions .btn{text-align:left;justify-content:flex-start;min-height:44px;white-space:normal}
