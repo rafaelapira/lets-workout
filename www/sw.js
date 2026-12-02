@@ -1,4 +1,4 @@
-const CACHE = 'lets-workout-v13';
+const CACHE = 'lets-workout-v15';
 const ASSETS = [
   './', './index.html', './styles.css', './app.js', './manifest.webmanifest',
   './assets/icon-192.png', './assets/icon-512.png', './assets/apple-touch-icon.png'
